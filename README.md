@@ -1,16 +1,14 @@
-## Hi there 👋
+### Olá, eu sou o Gabriel 👋
 
-<!--
-**gabrielazeved1/gabrielazeved1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor **Backend**, formado em **Engenharia de Computação pela UFU**.
+Gosto de APIs, dados e sistemas distribuídos.
 
-Here are some ideas to get you started:
+**Stack:** Java · Spring Boot · Python · FastAPI · Rust · Docker · PostgreSQL · AWS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Destaques**
+- `user-auth-api`: API de usuários com autenticação JWT (FastAPI)
+- `book_api_java`: API REST em Java 21 e Spring Boot
+- `dataflow`: pipeline de dados com Celery, PySpark e MinIO
+- `lamport-cluster`: cluster em Rust com relógios de Lamport
+
+📫 [LinkedIn](https://www.linkedin.com/in/gazevedosl/) · [Portfólio](https://gabriel-azevedo-portfolio.vercel.app/) · gazevedo.ti@gmail.com
